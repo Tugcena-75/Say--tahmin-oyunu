@@ -7,7 +7,7 @@ print ("**********")
 hedef_sayi = random.randint(1,100)
 tahmin_hakki = 5 
 
-print ("1 ile 100 arasında sayı tuttum. 5 hakkın var")
+print ("Bakalım 5 hakta bilebilecek misin? Başarılar!")
 
 # oyun döngüsü
 while tahmin_hakki>0:
